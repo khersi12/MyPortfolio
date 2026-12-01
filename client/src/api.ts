@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:3000";
-
+const API_URL = "https://myportfolio-api-khersi.onrender.com";
 export async function apiRequest(
   endpoint: string,
   options: RequestInit = {}
