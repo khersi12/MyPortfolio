@@ -8,7 +8,7 @@ function App() {
       <section className="home">
         <p className="home__eyebrow">Welcome to My Portfolio</p>
 
-        <img src="/Logoo.png" alt="Khadra Hersi logo" />
+        <img src="/Logoo.webp" alt="Khadra Hersi logo" />
 
         <h1>Hi, I'm Khadra Hersi</h1>
 
