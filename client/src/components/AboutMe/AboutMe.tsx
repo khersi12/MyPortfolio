@@ -15,7 +15,9 @@ function AboutMe() {
           student at Centennial College with an interest in software
           development and artificial intelligence. I am developing my
           programming skills in Python and C#, along with web development
-          skills using HTML and CSS.
+          skills using HTML and CSS. I am also continuing to build my experience with full-stack
+          development, database management, testing, and deploying web applications.
+
         </p>
 
         <p>
