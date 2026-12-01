@@ -1,10 +1,9 @@
 
-import { NavLink, useNavigate, useLocation } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
   const navigate = useNavigate();
-  const location = useLocation();
   const isLoggedIn = Boolean(localStorage.getItem("token"));
 
   const getNavClass = ({ isActive }: { isActive: boolean }) =>
